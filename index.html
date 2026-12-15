@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>France Villamor | WordPress &amp; Laravel Developer</title>
+<meta name="claude:search" content="Personal portfolio website of France Villamor, a WordPress and Laravel developer. It shows an about section, Go Tours travel websites, other client websites, design concepts and contact links, in a dark layout with yellow accents.">
+<meta name="description" content="France Villamor is a WordPress and Laravel developer and web designer, building websites since 2012.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#131313;--line:#262626;--text:#f4f2ec;--muted:#9d9a92;--y:#ffde59}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.7 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+i.s,h1 i,h2 i{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic;color:var(--y);letter-spacing:0}
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:9;display:flex;align-items:center;gap:4px;padding:6px;border-radius:99px;background:rgba(20,20,20,.78);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);white-space:nowrap}
+nav a{font-size:14px;font-weight:500;padding:8px 16px;border-radius:99px;transition:background .2s,color .2s}
+nav a:hover{background:#242424}
+nav a.cta{background:var(--y);color:#000;font-weight:700}
+.hero{position:relative;padding:170px 0 90px;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#ffffff08 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,#ffffff08 1px,transparent 1px) 0 0/64px 64px;-webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 72%);mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 72%)}
+.hero:after{content:"";position:absolute;z-index:-1;width:min(900px,100%);height:560px;left:50%;top:0;transform:translateX(-50%);background:radial-gradient(closest-side,#ffde5924,transparent);pointer-events:none}
+.center{text-align:center}
+.badge{display:inline-flex;align-items:center;gap:12px;padding:6px 18px 6px 6px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:14px;font-weight:600}
+.badge img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+h1{font-size:clamp(44px,8vw,108px);line-height:1;letter-spacing:-.045em;font-weight:600;margin:28px auto 0;max-width:11.5em}
+.lead{color:var(--muted);font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:26px auto 34px}
+.btns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:99px;border:1px solid #363636;font-weight:600;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--y)}
+.btn.solid{background:var(--y);border-color:var(--y);color:#000}
+.btn.solid:hover{box-shadow:0 10px 40px #ffde5945}
+.stage{margin:72px auto 0;max-width:1040px}
+.browser{background:#1a1a1a;border:1px solid #2c2c2c;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px -30px #000;transition:border-color .3s,transform .4s}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px}
+.bar i{width:9px;height:9px;border-radius:50%;background:#3a3a3a;flex:none}
+.bar i:first-child{background:var(--y)}
+.bar span{margin-left:10px;font-size:11px;color:#77746e;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.screen{aspect-ratio:5/4;overflow:hidden;background:#222}
+.screen img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.browser:hover{border-color:#ffde5970}
+.browser:hover img{transform:scale(1.045)}
+.stage .screen{aspect-ratio:16/9}
+.stage .browser{box-shadow:0 40px 120px -30px #ffde5933}
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:20px 0}
+.track{display:flex;width:max-content;animation:run 55s linear infinite}
+.track div{display:flex;align-items:center}
+.track span{font-size:20px;font-weight:600;color:var(--muted);padding:0 26px}
+.track em{color:var(--y);font-style:normal}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:120px 0 0;scroll-margin-top:30px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--y)}
+h2{font-size:clamp(36px,5.5vw,68px);line-height:1.04;letter-spacing:-.035em;font-weight:600;margin:14px 0 20px}
+.intro{color:var(--muted);max-width:48em}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px}
+.photo{padding:0;overflow:hidden;position:relative;aspect-ratio:4/5;align-self:start;width:100%;max-width:520px;justify-self:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo b{position:absolute;left:18px;bottom:18px;background:var(--y);color:#000;padding:8px 16px;border-radius:99px;font-size:14px}
+.copy p+p{margin-top:16px}
+.copy p{color:#cfccc4}
+.copy h3{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.stats div{border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13px;color:var(--muted);line-height:1.4}
+.stats strong{display:block;font-size:36px;color:var(--y);letter-spacing:-.03em;line-height:1.2}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.skills h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--y);margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.tags li{font-size:13px;padding:5px 12px;border-radius:99px;border:1px solid #333;color:#cfccc4}
+.features{display:grid;gap:20px;margin-top:50px}
+.feature{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px}
+.feature:nth-child(even){grid-template-columns:1fr 1.25fr}
+.feature:nth-child(even) .browser{order:2}
+.feature:nth-child(even) .info{padding:0 0 0 24px}
+.feature .screen{aspect-ratio:4/3}
+.info{padding-right:24px}
+.num{font:italic 400 54px/1 "Instrument Serif",Georgia,serif;color:var(--y)}
+.info h3{font-size:clamp(26px,2.8vw,36px);letter-spacing:-.025em;line-height:1.15;margin:12px 0}
+.info p{color:var(--muted)}
+.info .tags{margin:22px 0 26px}
+.link{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;border-bottom:1px solid var(--y);padding-bottom:3px}
+.link b{color:var(--y)}
+.soon{display:inline-block;font-size:13px;font-weight:600;color:var(--y);background:#ffde5912;padding:6px 14px;border-radius:99px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.card{display:flex;flex-direction:column;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 12px 22px}
+.card .browser{width:100%;box-shadow:none}
+.card h3{font-size:19px;line-height:1.3;margin:20px 10px 6px}
+.card p{font-size:14px;color:var(--muted);margin:0 10px;line-height:1.6}
+.card .link{margin:auto 10px 0;font-size:14px}
+.card p:has(+.link){margin-bottom:20px}
+.contact{margin:130px auto 24px;background:var(--y);color:#000;border-radius:36px;text-align:center;padding:90px 24px 70px}
+.contact h2{margin-top:0}
+.contact h2 i{color:#000}
+.contact p{max-width:30em;margin:0 auto 34px}
+.contact .btn{border-color:#0003}
+.contact .btn:hover{border-color:#000}
+.contact .btn.solid{background:#000;border-color:#000;color:var(--y);font-size:clamp(16px,2vw,20px);box-shadow:none;overflow-wrap:anywhere}
+.contact .social{display:flex;justify-content:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+footer{text-align:center;color:#6f6c66;font-size:13px;padding:10px 20px 34px}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:960px){
+ .about,.skills,.feature,.feature:nth-child(even){grid-template-columns:1fr}
+ .feature{gap:26px}
+ .feature:nth-child(even) .browser{order:0}
+ .info,.feature:nth-child(even) .info{padding:0 10px 14px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ section{padding-top:90px}
+}
+@media(max-width:640px){
+ nav a{padding:8px 10px;font-size:13px}
+ nav a.hide,nav a[href="#about"]{display:none}
+ .hero{padding:125px 0 60px}
+ .stage{margin-top:50px}
+ .grid,.stats{grid-template-columns:1fr}
+ .box:not(.photo){padding:26px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}.js .reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#about">About</a><a href="#gotours">Go Tours</a><a href="#work">Work</a><a class="hide" href="#concepts">Concepts</a><a href="resume.html">Resume</a><a class="cta" href="#contact">Hire me</a>
+</nav>
+
+<header class="hero"><div class="wrap center">
+  <div class="badge"><img src="img/france-avatar.jpg" alt="">France Villamor &middot; WordPress &amp; Laravel Developer</div>
+  <h1>I build websites that <i>work hard</i> for your business</h1>
+  <p class="lead">Designer and developer since 2012. I take your site from the first mockup to launch day, in WordPress or custom Laravel.</p>
+  <div class="btns"><a class="btn solid" href="#gotours">View my work &#8595;</a><a class="btn" href="#contact">Let's talk</a><a class="btn" href="resume.html">My resume</a></div>
+  <div class="stage"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>gogermantours.com</span></div><div class="screen"><img src="img/go-germany.jpg" alt="Go Germany Tours homepage"></div></div></div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="track"><div><span>WordPress</span><em>&#10022;</em><span>Laravel</span><em>&#10022;</em><span>Elementor</span><em>&#10022;</em><span>Divi</span><em>&#10022;</em><span>Figma</span><em>&#10022;</em><span>PHP</span><em>&#10022;</em><span>Tailwind CSS</span><em>&#10022;</em><span>Beaver Builder</span><em>&#10022;</em><span>MySQL</span><em>&#10022;</em><span>WPBakery</span><em>&#10022;</em><span>Alpine.js</span><em>&#10022;</em><span>Photoshop</span><em>&#10022;</em><span>Illustrator</span><em>&#10022;</em></div><div><span>WordPress</span><em>&#10022;</em><span>Laravel</span><em>&#10022;</em><span>Elementor</span><em>&#10022;</em><span>Divi</span><em>&#10022;</em><span>Figma</span><em>&#10022;</em><span>PHP</span><em>&#10022;</em><span>Tailwind CSS</span><em>&#10022;</em><span>Beaver Builder</span><em>&#10022;</em><span>MySQL</span><em>&#10022;</em><span>WPBakery</span><em>&#10022;</em><span>Alpine.js</span><em>&#10022;</em><span>Photoshop</span><em>&#10022;</em><span>Illustrator</span><em>&#10022;</em></div></div></div>
+
+<section id="about"><div class="wrap">
+  <div class="eyebrow">About me</div>
+  <h2>Designer and developer, <i>in one person</i></h2>
+  <div class="about" style="margin-top:40px">
+    <div class="box photo reveal"><img src="img/france.jpg" alt="Portrait of France Villamor"><b>Hi, I'm France</b></div>
+    <div class="box copy reveal">
+      <h3>I handle both the design and the build, so nothing gets lost between the mockup and the live site.</h3>
+      <p>I've been designing and building websites since 2012. I build in WordPress when a business needs a site it can easily run itself, and in Laravel when it needs something custom.</p>
+      <p>I've partnered with digital companies and clients across travel, healthcare, sports and property development.</p>
+      <div class="stats"><div><strong>2012</strong>Building websites since</div><div><strong>4</strong>Industries, from travel to healthcare</div><div><strong>2-in-1</strong>Design and development</div></div>
+    </div>
+  </div>
+  <div class="skills">
+    <div class="box reveal"><h4>WordPress</h4><ul class="tags"><li>WordPress</li><li>Elementor</li><li>Divi</li><li>Beaver Builder</li><li>WPBakery</li></ul></div>
+    <div class="box reveal"><h4>Custom development</h4><ul class="tags"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Tailwind CSS</li><li>Alpine.js</li></ul></div>
+    <div class="box reveal"><h4>Design</h4><ul class="tags"><li>Figma</li><li>Photoshop</li><li>Illustrator</li></ul></div>
+  </div>
+</div></section>
+
+<section id="gotours"><div class="wrap">
+  <div class="eyebrow">Featured project</div>
+  <h2>The <i>Go Tours</i> websites</h2>
+  <p class="intro">A family of travel websites built to turn Google Ads traffic into tour enquiries. I built them in Laravel with a custom admin, so the team can manage packages, pages and leads without a developer. They include multi-step enquiry quizzes, ad campaign tracking, GoHighLevel CRM and Google Sheets integration, and technical SEO.</p>
+  <div class="features"><article class="feature reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>gogermantours.com</span></div><div class="screen"><img src="img/go-germany.jpg" alt="Go Germany Tours homepage" loading="lazy"></div></div>
+      <div class="info"><span class="num">01</span><h3>Go Germany Tours</h3><p>Built the full site: tour packages, destinations, a quote quiz and an admin with roles, two-factor sign-in and passkeys.</p><ul class="tags"><li>Laravel</li><li>Tailwind CSS</li><li>Alpine.js</li><li>MySQL</li></ul><a class="link" href="https://gogermantours.com" target="_blank" rel="noopener">Visit website <b>&#8599;</b></a></div></article><article class="feature reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Go Italia Trips</span></div><div class="screen"><img src="img/go-italia.jpg" alt="Go Italia Trips homepage" loading="lazy"></div></div>
+      <div class="info"><span class="num">02</span><h3>Go Italia Trips</h3><p>Italy tour site with a survey-led hero that qualifies travelers before they enquire.</p><ul class="tags"><li>Laravel</li><li>Tailwind CSS</li><li>Alpine.js</li></ul><span class="soon">Launching soon</span></div></article><article class="feature reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Go Scottish Tours</span></div><div class="screen"><img src="img/go-scottish.jpg" alt="Go Scottish Tours homepage" loading="lazy"></div></div>
+      <div class="info"><span class="num">03</span><h3>Go Scottish Tours</h3><p>Self-drive, chauffeur-driven and coach tours of Scotland, with lead capture built into the homepage.</p><ul class="tags"><li>Laravel</li><li>Tailwind CSS</li><li>Alpine.js</li></ul><span class="soon">Launching soon</span></div></article><article class="feature reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Go Asian Tours</span></div><div class="screen"><img src="img/go-asian.jpg" alt="Go Asian Tours homepage" loading="lazy"></div></div>
+      <div class="info"><span class="num">04</span><h3>Go Asian Tours</h3><p>Luxury travel site for Asia, with destination search and quote requests.</p><ul class="tags"><li>Laravel</li><li>Tailwind CSS</li><li>Alpine.js</li></ul><span class="soon">Launching soon</span></div></article></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow">Selected work</div>
+  <h2>Client <i>websites</i></h2>
+  <div class="grid"><a class="card reveal" href="https://centurycricketcentres.com" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>centurycricketcentres.com</span></div><div class="screen"><img src="img/cricket-centre.jpg" alt="Century Cricket Centre website" loading="lazy"></div></div><h3>Century Cricket Centre</h3><p>Designed and built a bold, video-led WordPress site that sells 24/7 access to an indoor training facility and showcases its technology.</p><span class="link">Visit website <b>&#8599;</b></span></a><a class="card reveal" href="https://centurycricketcoaching.com" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>centurycricketcoaching.com</span></div><div class="screen"><img src="img/cricket-coaching.jpg" alt="Century Cricket Coaching website" loading="lazy"></div></div><h3>Century Cricket Coaching</h3><p>Designed and built a clean WordPress site that introduces the coaches and their approach, and guides players and parents to the coaching programs.</p><span class="link">Visit website <b>&#8599;</b></span></a><a class="card reveal" href="https://coraldevelopments.com.au" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>coraldevelopments.com.au</span></div><div class="screen"><img src="img/coral.jpg" alt="Coral Development website" loading="lazy"></div></div><h3>Coral Development</h3><p>Designed and built a WordPress site that explains property development as an investment and gives potential investors a clear path to get in touch.</p><span class="link">Visit website <b>&#8599;</b></span></a></div>
+</div></section>
+
+<section id="concepts"><div class="wrap">
+  <div class="eyebrow">More work</div>
+  <h2>Design <i>concepts</i></h2>
+  <div class="grid"><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Dr. Herbst</span></div><div class="screen"><img src="img/herbst.jpg" alt="Dr. Herbst website" loading="lazy"></div></div><h3>Dr. Herbst</h3><p>Healthcare</p></div><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Dr. Catalyst</span></div><div class="screen"><img src="img/catalyst.jpg" alt="Dr. Catalyst website" loading="lazy"></div></div><h3>Dr. Catalyst</h3><p>Healthcare marketing</p></div><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Website4MD</span></div><div class="screen"><img src="img/website4md.jpg" alt="Website4MD website" loading="lazy"></div></div><h3>Website4MD</h3><p>Healthcare marketing</p></div><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Pediacare</span></div><div class="screen"><img src="img/pediacare.jpg" alt="Pediacare website" loading="lazy"></div></div><h3>Pediacare</h3><p>Pediatrics</p></div><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Comprehensive</span></div><div class="screen"><img src="img/comprehensive.jpg" alt="Comprehensive website" loading="lazy"></div></div><h3>Comprehensive</h3><p>Healthcare</p></div><div class="card reveal"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Photography</span></div><div class="screen"><img src="img/photography.jpg" alt="Photography website" loading="lazy"></div></div><h3>Photography</h3><p>Creative</p></div></div>
+</div></section>
+
+<div class="wrap contact reveal" id="contact">
+  <h2>Have a website in mind?<br><i>Let's build it.</i></h2>
+  <p>Tell me a bit about your project and what you need.</p>
+  <a class="btn solid" href="mailto:xfranzce@gmail.com?subject=Website%20project">xfranzce@gmail.com</a>
+  <div class="social">
+    <a class="btn" href="https://www.linkedin.com/in/francevillamor/" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+    <a class="btn" href="https://github.com/xfranzce" target="_blank" rel="noopener">GitHub &#8599;</a>
+  </div>
+</div>
+<footer>France Villamor &middot; WordPress &amp; Laravel Developer</footer>
+
+<script>
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }));
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
